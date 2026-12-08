@@ -1,0 +1,25 @@
+{
+  "mode": "standalone_scripts",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 2,
+    "title": "NumPy arrays shapes and dtypes",
+    "status": "passed",
+    "seconds": 1.59,
+    "error": null,
+    "log": "002-numpy-arrays-shapes-and-dtypes/reports/standalone.log",
+    "folder": "002-numpy-arrays-shapes-and-dtypes",
+    "standalone_copy": true,
+    "script_sha256": "1b2aa4422a56d6e6b1e29658704f58ab4298cf9dfbb2733b08d160cbe0865b8d"
+  }
+}

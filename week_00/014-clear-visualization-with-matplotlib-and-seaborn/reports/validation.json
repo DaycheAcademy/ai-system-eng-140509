@@ -1,0 +1,25 @@
+{
+  "mode": "standalone_scripts",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 14,
+    "title": "Clear visualization with Matplotlib and seaborn",
+    "status": "passed",
+    "seconds": 3.14,
+    "error": null,
+    "log": "014-clear-visualization-with-matplotlib-and-seaborn/reports/standalone.log",
+    "folder": "014-clear-visualization-with-matplotlib-and-seaborn",
+    "standalone_copy": true,
+    "script_sha256": "da8cdbccf045b2a41782079eddbfc98968c254e01751677c86295e5e04b97cc3"
+  }
+}

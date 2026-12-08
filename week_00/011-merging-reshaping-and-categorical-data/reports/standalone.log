@@ -1,0 +1,30 @@
+   Pclass     Fare  class_median_fare
+0       3   7.2500             8.0500
+1       1  71.2833            60.2875
+2       3   7.9250             8.0500
+3       1  53.1000            60.2875
+4       3   8.0500             8.0500
+Sex       female      male
+Pclass                    
+1       0.968085  0.368852
+2       0.921053  0.157407
+3       0.500000  0.135447
+Sex     female  male
+Pclass              
+1           94   122
+2           76   108
+3          144   347
+   Pclass     Sex  survival_rate
+0       1  female       0.968085
+1       2  female       0.921053
+2       3  female       0.500000
+3       1    male       0.368852
+4       2    male       0.157407
+5       3    male       0.135447
+   Pclass     Sex  survival_rate    n
+0       1  female       0.968085   94
+1       2  female       0.921053   76
+2       3  female       0.500000  144
+3       1    male       0.368852  122
+4       2    male       0.157407  108
+5       3    male       0.135447  347

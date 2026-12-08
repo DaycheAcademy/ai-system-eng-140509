@@ -1,0 +1,23 @@
+{
+  "number": 13,
+  "title": "Data cleaning and explicit quality rules",
+  "section": "Python, NumPy, and pandas",
+  "folder": "013-data-cleaning-and-explicit-quality-rules",
+  "notebook": "013-data-cleaning-and-explicit-quality-rules/lesson.ipynb",
+  "script": "013-data-cleaning-and-explicit-quality-rules/lesson.py",
+  "sources": [
+    "Preprocessing/DiabetesPreprocessing.ipynb",
+    "DataCleaning/DiabetesPreprocessing.ipynb",
+    "DataCleaning/01/DC_DS.ipynb"
+  ],
+  "legacy_number": 12,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "diabetes"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

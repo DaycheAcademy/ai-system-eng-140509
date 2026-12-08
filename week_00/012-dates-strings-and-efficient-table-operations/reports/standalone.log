@@ -1,0 +1,28 @@
+parse failures 0
+               median  count
+sale_date                   
+2016-01-01  1009000.0      2
+2016-02-01   890000.0     35
+2016-03-01        NaN      0
+2016-04-01   835000.0    401
+2016-05-01   860000.0   1167
+0    abbotsford
+1    abbotsford
+2    abbotsford
+3    abbotsford
+4    abbotsford
+Name: Suburb, dtype: string
+timestamp
+2004-03-10    1.966667
+2004-03-11    2.239130
+2004-03-12    2.804545
+2004-03-13    2.695652
+2004-03-14    2.469565
+Freq: D, Name: CO(GT), dtype: float64
+timestamp
+2004-03-10     6
+2004-04-03    10
+2004-04-04     0
+2004-04-05    14
+2004-04-14    12
+Name: CO(GT), dtype: int64

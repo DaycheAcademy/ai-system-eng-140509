@@ -1,0 +1,23 @@
+{
+  "number": 4,
+  "title": "Broadcasting vectorization and missing values",
+  "section": "Python, NumPy, and pandas",
+  "folder": "004-broadcasting-vectorization-and-missing-values",
+  "notebook": "004-broadcasting-vectorization-and-missing-values/lesson.ipynb",
+  "script": "004-broadcasting-vectorization-and-missing-values/lesson.py",
+  "sources": [
+    "Numpy/Numpy-001.ipynb",
+    "Numpy/CompareNumpyPython.ipynb"
+  ],
+  "legacy_number": 4,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight",
+    "titanic"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

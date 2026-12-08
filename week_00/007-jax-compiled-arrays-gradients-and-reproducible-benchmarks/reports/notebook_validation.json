@@ -1,0 +1,25 @@
+{
+  "mode": "notebooks",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 7,
+    "title": "JAX compiled arrays gradients and reproducible benchmarks",
+    "status": "passed",
+    "seconds": 9.0,
+    "error": null,
+    "log": "007-jax-compiled-arrays-gradients-and-reproducible-benchmarks/reports/notebook.log",
+    "folder": "007-jax-compiled-arrays-gradients-and-reproducible-benchmarks",
+    "standalone_copy": false,
+    "script_sha256": "6a41534ad2bb279e4daa657b1c25272bc2b09f7b5a005f5a7f4805d1d955da5b"
+  }
+}

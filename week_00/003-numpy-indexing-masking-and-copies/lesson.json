@@ -1,0 +1,21 @@
+{
+  "number": 3,
+  "title": "NumPy indexing masking and copies",
+  "section": "Python, NumPy, and pandas",
+  "folder": "003-numpy-indexing-masking-and-copies",
+  "notebook": "003-numpy-indexing-masking-and-copies/lesson.ipynb",
+  "script": "003-numpy-indexing-masking-and-copies/lesson.py",
+  "sources": [
+    "Numpy/Numpy-001.ipynb"
+  ],
+  "legacy_number": 3,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

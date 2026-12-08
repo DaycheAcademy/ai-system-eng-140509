@@ -1,0 +1,21 @@
+{
+  "number": 2,
+  "title": "NumPy arrays shapes and dtypes",
+  "section": "Python, NumPy, and pandas",
+  "folder": "002-numpy-arrays-shapes-and-dtypes",
+  "notebook": "002-numpy-arrays-shapes-and-dtypes/lesson.ipynb",
+  "script": "002-numpy-arrays-shapes-and-dtypes/lesson.py",
+  "sources": [
+    "Numpy/Numpy-001.ipynb"
+  ],
+  "legacy_number": 2,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

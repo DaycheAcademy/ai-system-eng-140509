@@ -1,0 +1,55 @@
+   PassengerId  Survived  Pclass  \
+0            1         0       3   
+1            2         1       1   
+2            3         1       3   
+
+                                                Name     Sex   Age  SibSp  \
+0                            Braund, Mr. Owen Harris    male  22.0      1   
+1  Cumings, Mrs. John Bradley (Florence Briggs Th...  female  38.0      1   
+2                             Heikkinen, Miss. Laina  female  26.0      0   
+
+   Parch            Ticket     Fare Cabin Embarked  
+0      0         A/5 21171   7.2500   NaN        S  
+1      0          PC 17599  71.2833   C85        C  
+2      0  STON/O2. 3101282   7.9250   NaN        S  
+PassengerId      int64
+Survived         int64
+Pclass           int64
+Name               str
+Sex                str
+Age            float64
+SibSp            int64
+Parch            int64
+Ticket             str
+Fare           float64
+Cabin              str
+Embarked           str
+dtype: object
+              Age        Fare
+count  714.000000  891.000000
+mean    29.699118   32.204208
+std     14.526497   49.693429
+min      0.420000    0.000000
+25%     20.125000    7.910400
+50%     28.000000   14.454200
+75%     38.000000   31.000000
+max     80.000000  512.329200
+Survived      Int64
+Name         string
+Age         Float64
+dtype: object
+a    11
+b    22
+dtype: int64
+   PassengerId   Age
+0            1  22.0
+1            2  38.0
+2            3  26.0
+   PassengerId  Survived
+0            1         0
+1            2         1
+2            3         1
+0       2
+1    <NA>
+2       4
+dtype: Int64

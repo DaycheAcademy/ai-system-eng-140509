@@ -1,0 +1,33 @@
+C:\Users\Masoud\AppData\Local\Packages\openai.codex_2p2nqsd0c76g0\AC\#!sandbox.{5139ace6-ab2c-4716-8de8-2b4bc32d1cb3}\Temp\dslearnv2-standalone-y2zlvcaa\lesson\lesson.py:106: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+                dtype  missing_fraction  unique
+BuildingArea  float64          0.578060     613
+YearBuilt     float64          0.513046     144
+CouncilArea       str          0.335018      33
+Landsize      float64          0.260546    1449
+Car           float64          0.194390      11
+Bathroom      float64          0.188682       9
+Bedroom2      float64          0.188574      12
+Longtitude    float64          0.181126    8168
+0.00      85000.0
+0.25     633000.0
+0.50     880000.0
+0.75    1302000.0
+0.99    3400000.0
+1.00    9000000.0
+Name: Price, dtype: float64
+duplicate addresses 262
+          n  median_price        q90
+Rooms                               
+1       909      390000.0   567100.0
+2      4992      670000.0  1200000.0
+3      7953      921000.0  1670000.0
+4      3648     1270000.0  2400000.0
+5       773     1600000.0  3200000.0
+6        92     1800000.0  2800000.0
+       size      mean
+Type                 
+h     12095  0.567011
+t      2005  0.614963
+u      4296  0.591946
+Limitation: recorded property types may differ in age, region, and collection process.

@@ -1,0 +1,24 @@
+{
+  "number": 14,
+  "title": "Clear visualization with Matplotlib and seaborn",
+  "section": "Visualization and statistical foundations",
+  "folder": "014-clear-visualization-with-matplotlib-and-seaborn",
+  "notebook": "014-clear-visualization-with-matplotlib-and-seaborn/lesson.ipynb",
+  "script": "014-clear-visualization-with-matplotlib-and-seaborn/lesson.py",
+  "sources": [
+    "DataVisualization/MatplotlibPandasSeaborn.ipynb",
+    "DataVisualization/Plotly.ipynb"
+  ],
+  "legacy_number": 13,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight",
+    "melbourne",
+    "titanic"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

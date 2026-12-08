@@ -1,0 +1,25 @@
+          n  median_price  mean_rooms
+Type                                 
+h     12095     1060000.0    3.280116
+t      2005      841000.0    2.869327
+u      4296      570000.0    1.994181
+0    1.396226
+1    0.976415
+2    1.382075
+3    0.801887
+4    1.509434
+Name: Price, dtype: float64
+            AirPassengers  trailing_mean
+Month                                   
+1960-08-01            606     463.333333
+1960-09-01            508     467.083333
+1960-10-01            461     471.583333
+1960-11-01            390     473.916667
+1960-12-01            432     476.166667
+                               n     median
+Regionname                                 
+Northern Metropolitan       5307   765000.0
+Western Metropolitan        3887   765000.0
+South-Eastern Metropolitan   680   818000.0
+Eastern Metropolitan        1995  1000500.0
+Southern Metropolitan       6343  1230000.0

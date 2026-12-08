@@ -1,0 +1,23 @@
+{
+  "number": 10,
+  "title": "Grouping aggregation and window calculations",
+  "section": "Python, NumPy, and pandas",
+  "folder": "010-grouping-aggregation-and-window-calculations",
+  "notebook": "010-grouping-aggregation-and-window-calculations/lesson.ipynb",
+  "script": "010-grouping-aggregation-and-window-calculations/lesson.py",
+  "sources": [
+    "Pandas/pandas-basic.ipynb",
+    "Pandas/MelbornEDA.ipynb"
+  ],
+  "legacy_number": 9,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "melbourne",
+    "passengers"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

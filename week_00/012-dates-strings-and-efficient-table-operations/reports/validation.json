@@ -1,0 +1,25 @@
+{
+  "mode": "standalone_scripts",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 12,
+    "title": "Dates strings and efficient table operations",
+    "status": "passed",
+    "seconds": 1.68,
+    "error": null,
+    "log": "012-dates-strings-and-efficient-table-operations/reports/standalone.log",
+    "folder": "012-dates-strings-and-efficient-table-operations",
+    "standalone_copy": true,
+    "script_sha256": "b311ca2c6b2d8f46223fc525db5796744ee1dc12e13cb03a64347828ecef928f"
+  }
+}

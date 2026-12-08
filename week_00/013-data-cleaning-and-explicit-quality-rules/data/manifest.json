@@ -1,0 +1,10 @@
+{
+  "diabetes": {
+    "source": "Preprocessing/pima-indians-diabetes.csv",
+    "destination": "data/raw/diabetes.csv",
+    "source_sha256": "6bfe5d0f379d17a0e0819b996407e3c09bf80febd4287f2ed212190dfff154af",
+    "sha256": "6bfe5d0f379d17a0e0819b996407e3c09bf80febd4287f2ed212190dfff154af",
+    "bytes": 23278,
+    "preparation": "Full original file, byte-for-byte copy"
+  }
+}

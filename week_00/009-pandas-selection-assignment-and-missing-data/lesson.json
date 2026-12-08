@@ -1,0 +1,22 @@
+{
+  "number": 9,
+  "title": "pandas selection assignment and missing data",
+  "section": "Python, NumPy, and pandas",
+  "folder": "009-pandas-selection-assignment-and-missing-data",
+  "notebook": "009-pandas-selection-assignment-and-missing-data/lesson.ipynb",
+  "script": "009-pandas-selection-assignment-and-missing-data/lesson.py",
+  "sources": [
+    "Pandas/pandas-basic.ipynb",
+    "DataCleaning/Flights.ipynb"
+  ],
+  "legacy_number": 8,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "titanic"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

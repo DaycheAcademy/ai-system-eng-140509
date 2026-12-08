@@ -1,0 +1,3 @@
+sample mean 66.56508100215432 bootstrap interval [65.80130656 67.29538039]
+{'numpy': 0.0003131000557914376, 'python': 0.017824499984271824}
+sample proportion 0.11 dataset proportion 0.0729

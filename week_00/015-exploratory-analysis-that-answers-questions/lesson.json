@@ -1,0 +1,23 @@
+{
+  "number": 15,
+  "title": "Exploratory analysis that answers questions",
+  "section": "Visualization and statistical foundations",
+  "folder": "015-exploratory-analysis-that-answers-questions",
+  "notebook": "015-exploratory-analysis-that-answers-questions/lesson.ipynb",
+  "script": "015-exploratory-analysis-that-answers-questions/lesson.py",
+  "sources": [
+    "Pandas/MelbornEDA.ipynb",
+    "Pandas/HotelEDA.ipynb",
+    "DescriptiveStatistics/AutoEDA.ipynb"
+  ],
+  "legacy_number": 14,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "melbourne"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

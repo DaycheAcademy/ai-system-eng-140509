@@ -1,0 +1,22 @@
+{
+  "number": 11,
+  "title": "Merging reshaping and categorical data",
+  "section": "Python, NumPy, and pandas",
+  "folder": "011-merging-reshaping-and-categorical-data",
+  "notebook": "011-merging-reshaping-and-categorical-data/lesson.ipynb",
+  "script": "011-merging-reshaping-and-categorical-data/lesson.py",
+  "sources": [
+    "Pandas/pandas-002.ipynb",
+    "CluteringRFM/RFMCLustering.ipynb"
+  ],
+  "legacy_number": 10,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "titanic"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

@@ -1,0 +1,23 @@
+{
+  "number": 16,
+  "title": "Descriptive statistics center spread and robustness",
+  "section": "Visualization and statistical foundations",
+  "folder": "016-descriptive-statistics-center-spread-and-robustness",
+  "notebook": "016-descriptive-statistics-center-spread-and-robustness/lesson.ipynb",
+  "script": "016-descriptive-statistics-center-spread-and-robustness/lesson.py",
+  "sources": [
+    "DescriptiveStatistics/ML04.ipynb",
+    "DescriptiveStatistics/SSC.ipynb",
+    "DescriptiveStatistics/Flights.ipynb"
+  ],
+  "legacy_number": 15,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

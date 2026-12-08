@@ -1,0 +1,25 @@
+{
+  "mode": "standalone_scripts",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 10,
+    "title": "Grouping aggregation and window calculations",
+    "status": "passed",
+    "seconds": 1.63,
+    "error": null,
+    "log": "010-grouping-aggregation-and-window-calculations/reports/standalone.log",
+    "folder": "010-grouping-aggregation-and-window-calculations",
+    "standalone_copy": true,
+    "script_sha256": "a39b068b3b7dec8c7707ae9a993f4f45a81be277cd9b2be4cab6c54e7e8a9aea"
+  }
+}

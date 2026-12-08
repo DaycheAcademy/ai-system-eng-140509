@@ -1,0 +1,22 @@
+{
+  "number": 5,
+  "title": "Linear algebra least squares and numerical stability",
+  "section": "Python, NumPy, and pandas",
+  "folder": "005-linear-algebra-least-squares-and-numerical-stability",
+  "notebook": "005-linear-algebra-least-squares-and-numerical-stability/lesson.ipynb",
+  "script": "005-linear-algebra-least-squares-and-numerical-stability/lesson.py",
+  "sources": [
+    "Numpy/Numpy-001.ipynb",
+    "Regression/HousePriceRegression.ipynb"
+  ],
+  "legacy_number": 5,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

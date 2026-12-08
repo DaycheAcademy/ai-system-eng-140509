@@ -1,0 +1,25 @@
+{
+  "mode": "standalone_scripts",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 6,
+    "title": "Random sampling and honest performance measurements",
+    "status": "passed",
+    "seconds": 1.62,
+    "error": null,
+    "log": "006-random-sampling-and-honest-performance-measurements/reports/standalone.log",
+    "folder": "006-random-sampling-and-honest-performance-measurements",
+    "standalone_copy": true,
+    "script_sha256": "06f6509b5a50822d42a76323291e5ea3e3867b93bc43cd2b42e784f3786373fd"
+  }
+}

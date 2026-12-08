@@ -1,0 +1,23 @@
+{
+  "number": 6,
+  "title": "Random sampling and honest performance measurements",
+  "section": "Python, NumPy, and pandas",
+  "folder": "006-random-sampling-and-honest-performance-measurements",
+  "notebook": "006-random-sampling-and-honest-performance-measurements/lesson.ipynb",
+  "script": "006-random-sampling-and-honest-performance-measurements/lesson.py",
+  "sources": [
+    "Numpy/CompareNumpyPython.ipynb",
+    "Numpy/CompareNumpyPythonJax.ipynb",
+    "TorchTensor/TorchTensorNumpyListSpeed.ipynb"
+  ],
+  "legacy_number": 6,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "height_weight"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

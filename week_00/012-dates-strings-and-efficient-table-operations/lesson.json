@@ -1,0 +1,24 @@
+{
+  "number": 12,
+  "title": "Dates strings and efficient table operations",
+  "section": "Python, NumPy, and pandas",
+  "folder": "012-dates-strings-and-efficient-table-operations",
+  "notebook": "012-dates-strings-and-efficient-table-operations/lesson.ipynb",
+  "script": "012-dates-strings-and-efficient-table-operations/lesson.py",
+  "sources": [
+    "Pandas/pandas-basic.ipynb",
+    "TimeSeries/TimeSeries001.ipynb",
+    "AirQuality/AirQuality.ipynb"
+  ],
+  "legacy_number": 11,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "air_quality",
+    "melbourne"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

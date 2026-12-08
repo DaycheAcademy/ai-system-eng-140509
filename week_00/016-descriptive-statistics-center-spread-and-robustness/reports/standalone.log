@@ -1,0 +1,12 @@
+{'mean_cm': np.float64(168.57360177724595), 'median_cm': 168.447898007733, 'sample_sd_cm': np.float64(9.772721426764), 'IQR_cm': 14.398348763864021}
+        count       mean     median       std
+Gender                                       
+Female   5000  63.708774  63.730924  2.696284
+Male     5000  69.026346  69.027709  2.863362
+mean change 0.9830443353887404
+median change 0.00043347606890620227
+IQR flags 8
+Height    0.057973
+Weight    0.198887
+dtype: float64
+Both numerator and denominator use the same units; their ratio cancels them.

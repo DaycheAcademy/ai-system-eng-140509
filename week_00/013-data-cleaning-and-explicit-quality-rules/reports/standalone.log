@@ -1,0 +1,18 @@
+glucose             5
+blood_pressure     35
+skin              227
+insulin           374
+bmi                11
+Name: zero_count, dtype: int64
+pregnancies         0
+glucose             5
+blood_pressure     35
+skin              227
+insulin           374
+bmi                11
+pedigree            0
+age                 0
+target              0
+dtype: int64
+(576, 13) (192, 13)
+C:\Users\Masoud\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0\AC\#!sandbox.{5139ace6-ab2c-4716-8de8-2b4bc32d1cb3}\Temp\dslearnv2-standalone-akifhiuh\lesson\artifacts\cleaning\missingness.csv

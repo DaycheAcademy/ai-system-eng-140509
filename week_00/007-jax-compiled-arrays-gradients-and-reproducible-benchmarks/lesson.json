@@ -1,0 +1,22 @@
+{
+  "number": 7,
+  "title": "JAX compiled arrays gradients and reproducible benchmarks",
+  "section": "Python, NumPy, and pandas",
+  "folder": "007-jax-compiled-arrays-gradients-and-reproducible-benchmarks",
+  "notebook": "007-jax-compiled-arrays-gradients-and-reproducible-benchmarks/lesson.ipynb",
+  "script": "007-jax-compiled-arrays-gradients-and-reproducible-benchmarks/lesson.py",
+  "sources": [
+    "https://docs.jax.dev/en/latest/jit-compilation.html",
+    "Numpy/CompareNumpyPythonJax.ipynb"
+  ],
+  "legacy_number": null,
+  "kind": "jax",
+  "data_keys": [],
+  "datasets": [
+    "height_weight"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

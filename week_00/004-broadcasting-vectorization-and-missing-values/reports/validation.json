@@ -1,0 +1,25 @@
+{
+  "mode": "standalone_scripts",
+  "python": "3.13.9 (tags/v3.13.9:8183fa5, Oct 14 2025, 14:09:13) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "torch": "2.10.0",
+    "keras": "3.16.0",
+    "gymnasium": "1.4.0",
+    "statsmodels": "0.15.0"
+  },
+  "result": {
+    "number": 4,
+    "title": "Broadcasting vectorization and missing values",
+    "status": "passed",
+    "seconds": 1.61,
+    "error": null,
+    "log": "004-broadcasting-vectorization-and-missing-values/reports/standalone.log",
+    "folder": "004-broadcasting-vectorization-and-missing-values",
+    "standalone_copy": true,
+    "script_sha256": "c20c0856714395866ddbb801ae44bf6b067e2e6fef8181327f82ee9feeab411c"
+  }
+}

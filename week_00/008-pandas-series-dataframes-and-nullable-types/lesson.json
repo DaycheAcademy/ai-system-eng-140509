@@ -1,0 +1,22 @@
+{
+  "number": 8,
+  "title": "pandas Series DataFrames and nullable types",
+  "section": "Python, NumPy, and pandas",
+  "folder": "008-pandas-series-dataframes-and-nullable-types",
+  "notebook": "008-pandas-series-dataframes-and-nullable-types/lesson.ipynb",
+  "script": "008-pandas-series-dataframes-and-nullable-types/lesson.py",
+  "sources": [
+    "Pandas/pandas-basic.ipynb",
+    "Pandas/pandas-002.ipynb"
+  ],
+  "legacy_number": 7,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "titanic"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

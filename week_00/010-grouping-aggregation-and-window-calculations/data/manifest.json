@@ -1,0 +1,18 @@
+{
+  "melbourne": {
+    "source": "Pandas/melb_data.csv",
+    "destination": "data/raw/melbourne.csv",
+    "source_sha256": "e0af13372e5f84235e9df02b5ea9182d55aaeb8693c92df6e9c7d4eba1d0b59d",
+    "sha256": "e0af13372e5f84235e9df02b5ea9182d55aaeb8693c92df6e9c7d4eba1d0b59d",
+    "bytes": 2780441,
+    "preparation": "Full original file, byte-for-byte copy"
+  },
+  "passengers": {
+    "source": "TimeSeries/AirPassengers.csv",
+    "destination": "data/raw/passengers.csv",
+    "source_sha256": "05ebf0b4a248f489bb046ce45143980ea1bde004790d1a34b9c617df00e4baa3",
+    "sha256": "05ebf0b4a248f489bb046ce45143980ea1bde004790d1a34b9c617df00e4baa3",
+    "bytes": 1748,
+    "preparation": "Full original file, byte-for-byte copy"
+  }
+}
