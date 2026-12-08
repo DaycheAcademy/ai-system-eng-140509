@@ -1,0 +1,25 @@
+{
+  "number": 28,
+  "title": "Problem framing splits and baseline models",
+  "section": "Supervised machine learning",
+  "folder": "028-problem-framing-splits-and-baseline-models",
+  "notebook": "028-problem-framing-splits-and-baseline-models/lesson.ipynb",
+  "script": "028-problem-framing-splits-and-baseline-models/lesson.py",
+  "sources": [
+    "Classification/IRISDatasetDecisionTree.ipynb",
+    "Regression/HousePriceRegression.ipynb",
+    "GridSearch/Heart.ipynb"
+  ],
+  "legacy_number": 23,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "cancer",
+    "melbourne",
+    "mobile"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

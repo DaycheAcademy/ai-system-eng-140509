@@ -1,0 +1,22 @@
+{
+  "number": 1,
+  "title": "Reproducible Python and the course datasets",
+  "section": "Python, NumPy, and pandas",
+  "folder": "001-reproducible-python-and-the-course-datasets",
+  "notebook": "001-reproducible-python-and-the-course-datasets/lesson.ipynb",
+  "script": "001-reproducible-python-and-the-course-datasets/lesson.py",
+  "sources": [
+    "Numpy/Numpy-001.ipynb",
+    "Pandas/pandas-basic.ipynb"
+  ],
+  "legacy_number": 1,
+  "kind": "core",
+  "data_keys": [],
+  "datasets": [
+    "titanic"
+  ],
+  "media": [],
+  "standalone": true,
+  "outputs": "artifacts/",
+  "static_assets": "assets/"
+}

@@ -1,0 +1,26 @@
+{
+  "cancer": {
+    "source": "CCancer/wdbc.data",
+    "destination": "data/raw/cancer.data",
+    "source_sha256": "d606af411f3e5be8a317a5a8b652b425aaf0ff38ca683d5327ffff94c3695f4a",
+    "sha256": "d606af411f3e5be8a317a5a8b652b425aaf0ff38ca683d5327ffff94c3695f4a",
+    "bytes": 124103,
+    "preparation": "Full original file, byte-for-byte copy"
+  },
+  "melbourne": {
+    "source": "Pandas/melb_data.csv",
+    "destination": "data/raw/melbourne.csv",
+    "source_sha256": "e0af13372e5f84235e9df02b5ea9182d55aaeb8693c92df6e9c7d4eba1d0b59d",
+    "sha256": "e0af13372e5f84235e9df02b5ea9182d55aaeb8693c92df6e9c7d4eba1d0b59d",
+    "bytes": 2780441,
+    "preparation": "Full original file, byte-for-byte copy"
+  },
+  "mobile": {
+    "source": "MobileDataBehaviour/user_behavior_dataset.csv",
+    "destination": "data/raw/mobile.csv",
+    "source_sha256": "3a1ee9f647e208fa77b346917774f05ae35e43ed8700a6ae0de2926277f6c9ac",
+    "sha256": "3a1ee9f647e208fa77b346917774f05ae35e43ed8700a6ae0de2926277f6c9ac",
+    "bytes": 38878,
+    "preparation": "Full original file, byte-for-byte copy"
+  }
+}
