@@ -1,0 +1,40 @@
+stages:
+  preprocess:
+    cmd: C:\ProgramData\anaconda3\python.exe scripts/train.py --stage preprocess
+    deps:
+      - data/raw/intrusion.csv
+      - src/data/preprocessing.py
+    params:
+      - data
+      - preprocessing
+    outs:
+      - data/processed/train.pkl
+      - data/processed/test.pkl
+      - data/processed/scaler.pkl
+
+  train:
+    cmd: C:\ProgramData\anaconda3\python.exe scripts/train.py --stage train
+    deps:
+      - data/processed/train.pkl
+      - src/models/neural_network.py
+      - src/models/trainer.py
+    params:
+      - model
+      - training
+    outs:
+      - models/best_model.pth
+    metrics:
+      - metrics/train_metrics.json:
+          cache: false
+
+  evaluate:
+    cmd: C:\ProgramData\anaconda3\python.exe scripts/evaluate.py
+    deps:
+      - data/processed/test.pkl
+      - models/best_model.pth
+      - src/evaluation/metrics.py
+    outs:
+      - metrics/test_metrics.json:
+          cache: false
+      - metrics/confusion_matrix.png:
+          cache: false

@@ -1,0 +1,42 @@
+data:
+  raw_path: data/raw/intrusion.csv
+  processed_path: data/processed/
+  test_size: 0.2
+  validation_size: 0.1
+  random_state: 42
+
+preprocessing:
+  normalize: true
+  handle_imbalance: true
+  sampling_strategy: 0.5
+
+model:
+  architecture: "MLP"
+  input_features: auto
+  hidden_layers: [128, 64, 32]
+  dropout_rate: 0.3
+  activation: "relu"
+  output_classes: 2
+
+training:
+  batch_size: 256
+  epochs: 50
+  learning_rate: 0.001
+  optimizer: "adam"
+  weight_decay: 0.0001
+  early_stopping_patience: 10
+  scheduler: "ReduceLROnPlateau"
+  scheduler_patience: 5
+
+evaluation:
+  metrics:
+    - accuracy
+    - precision
+    - recall
+    - f1_score
+    - roc_auc
+  
+mlflow:
+  experiment_name: "network_intrusion_detection"
+  tracking_uri: "file:///app/mlruns"
+  artifact_location: "file:///app/mlruns"

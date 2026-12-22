@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: C:\ProgramData\anaconda3\python.exe scripts/train.py --stage preprocess
+    deps:
+    - path: data/raw/intrusion.csv
+      hash: md5
+      md5: bb5968b42ccb571ae418484a853011f9
+      size: 22282855
+    - path: src/data/preprocessing.py
+      hash: md5
+      md5: 0a0ab695b42fd74b73d43eee881118ed
+      size: 6552
+    params:
+      params.yaml:
+        data:
+          raw_path: data/raw/intrusion.csv
+          processed_path: data/processed/
+          test_size: 0.2
+          validation_size: 0.1
+          random_state: 42
+        preprocessing:
+          normalize: true
+          handle_imbalance: true
+          sampling_strategy: 0.5
+    outs:
+    - path: data/processed/scaler.pkl
+      hash: md5
+      md5: 04b8d425bf2524b741544ee0521b1c56
+      size: 738
+    - path: data/processed/test.pkl
+      hash: md5
+      md5: 98c7d06d06416751ae441fa6d19a9d15
+      size: 3595324
+    - path: data/processed/train.pkl
+      hash: md5
+      md5: e53c767838cc7c37349a08c97d9c476d
+      size: 15379464
