@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+      normal       1.00      1.00      1.00      2583
+  suspicious       1.00      1.00      1.00      5590
+     unknown       0.97      0.97      0.97       827
+
+    accuracy                           0.99      9000
+   macro avg       0.99      0.99      0.99      9000
+weighted avg       0.99      0.99      0.99      9000
