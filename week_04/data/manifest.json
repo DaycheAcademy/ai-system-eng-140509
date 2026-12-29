@@ -1,0 +1,20 @@
+{
+  "week": "week_04",
+  "note": "همهٔ داده‌ها و دارایی‌های لازم این هفته در همین پوشه نگه‌داری می‌شوند؛ مسیرها نسبت به پوشهٔ هفته هستند.",
+  "files": [
+    {
+      "path": "data/elevator.zip",
+      "bytes": 5687022,
+      "sha256": "1461f6892da6ca7d88a330005313563ce7be23bd865a74e2a0cc19f70e3de3f4",
+      "source": "ml-dl-systems-main/data/p023/data.zip",
+      "usage": "مقایسهٔ خانوادهٔ مدل و ثبت آزمایش"
+    },
+    {
+      "path": "assets/experiment_note_template.md",
+      "bytes": 922,
+      "sha256": "1cb154fb451d5d81d110810302ca50d946c55a18c8b08cda6197b39f2ebd28b6",
+      "source": "قالب یادداشت آزمایش و تحلیل خطا",
+      "usage": "دارایی این هفته (در همین پوشه)"
+    }
+  ]
+}

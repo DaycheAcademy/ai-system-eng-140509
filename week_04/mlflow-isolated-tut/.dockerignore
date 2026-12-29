@@ -1,0 +1,9 @@
+.venv
+__pycache__
+reports
+artifacts
+assets
+*.ipynb
+.git
+.env
+.env.*

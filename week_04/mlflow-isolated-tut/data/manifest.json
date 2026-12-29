@@ -1,0 +1,10 @@
+{
+  "compact_credit_default": {
+    "source": "https://www.kaggle.com/datasets/uciml/default-of-credit-card-clients-dataset",
+    "destination": "data/raw/compact/credit-default/UCI_Credit_Card.csv",
+    "sha256": "a0f0ab49d6326671d6cd83be5c88dcf18007025fe9a53ecd699119c871176ca1",
+    "source_sha256": "a0f0ab49d6326671d6cd83be5c88dcf18007025fe9a53ecd699119c871176ca1",
+    "bytes": 2862995,
+    "preparation": "Full original Kaggle release file; no rows removed or generated. Modeling budgets are declared in the lesson."
+  }
+}

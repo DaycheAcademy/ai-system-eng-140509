@@ -1,0 +1,27 @@
+{
+  "week": "week_05",
+  "note": "همهٔ داده‌ها و دارایی‌های لازم این هفته در همین پوشه نگه‌داری می‌شوند؛ مسیرها نسبت به پوشهٔ هفته هستند.",
+  "files": [
+    {
+      "path": "data/titanic.csv",
+      "bytes": 61194,
+      "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f",
+      "source": "auxalary/001 — titanic.csv",
+      "usage": "بستهٔ مدل، پیش‌پردازش و قرارداد"
+    },
+    {
+      "path": "assets/model_card_template.md",
+      "bytes": 669,
+      "sha256": "91591eb4d32c4c3741022e288e879bff2cc21e2c1aa9363d241b114d62b329ec",
+      "source": "قالب کارت مدل",
+      "usage": "دارایی این هفته (در همین پوشه)"
+    },
+    {
+      "path": "assets/sample_request.json",
+      "bytes": 90,
+      "sha256": "0aaf06c8c8a7bd504eab50eb34d90f2e2e3c9ce658564271017e8872ffa951b7",
+      "source": "نمونهٔ درخواست معتبر برای آزمون قرارداد مدل",
+      "usage": "دارایی این هفته (در همین پوشه)"
+    }
+  ]
+}

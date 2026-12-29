@@ -1,0 +1,7 @@
+{
+  "Pclass": 3,
+  "Age": 27,
+  "Fare": 18.0,
+  "Sex": "male",
+  "Embarked": "S"
+}
