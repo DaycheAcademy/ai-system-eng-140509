@@ -1,0 +1,6 @@
+outs:
+- md5: 0d29a99a3e548e02fab5352517366969.dir
+  size: 135644400
+  nfiles: 9
+  hash: md5
+  path: Inertial Signals

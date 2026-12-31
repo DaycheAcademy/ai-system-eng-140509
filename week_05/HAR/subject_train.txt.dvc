@@ -1,0 +1,5 @@
+outs:
+- md5: 890ee3bca62ef477e218f241ae84c898
+  size: 20152
+  hash: md5
+  path: subject_train.txt

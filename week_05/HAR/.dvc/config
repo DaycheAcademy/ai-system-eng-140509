@@ -1,0 +1,6 @@
+[core]
+remote = dayche
+
+['remote "dayche"']
+url = s3://dayche/har
+endpointurl = https://s3.ir-central1.arvanstorage.ir

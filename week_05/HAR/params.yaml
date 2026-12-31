@@ -1,0 +1,12 @@
+split:
+  test_size: 0.2
+  random_state: 42
+model:
+  objective: multi:softprob
+  n_estimators: 100
+  max_depth: 5
+  learning_rate: 0.1
+  tree_method: hist
+  n_jobs: 4
+mlflow:
+  experiment_name: HAR-XGBoost
