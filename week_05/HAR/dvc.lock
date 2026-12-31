@@ -1,0 +1,56 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python train.py
+    deps:
+    - path: X_train.txt
+      hash: md5
+      md5: 8fac6d9d9463c7a7e3620fc9c5b85e46
+      size: 66006256
+    - path: requirements.txt
+      hash: md5
+      md5: edff803d3b9a8223d6d07315eb3914ab
+      size: 189
+    - path: subject_train.txt
+      hash: md5
+      md5: 890ee3bca62ef477e218f241ae84c898
+      size: 20152
+    - path: train.py
+      hash: md5
+      md5: 0d285b5916f36c4aa1c9a5009d68714f
+      size: 5360
+    - path: y_train.txt
+      hash: md5
+      md5: 03cde39e4f847aea23d3b106428b67d5
+      size: 14704
+    params:
+      params.yaml:
+        mlflow:
+          experiment_name: HAR-XGBoost
+        model:
+          objective: multi:softprob
+          n_estimators: 100
+          max_depth: 5
+          learning_rate: 0.1
+          tree_method: hist
+          n_jobs: 4
+        split:
+          test_size: 0.2
+          random_state: 42
+    outs:
+    - path: metrics/confusion_matrix.png
+      hash: md5
+      md5: fe318d53c43a0743b70bdbc7fd94fc5a
+      size: 64668
+    - path: metrics/predictions.csv
+      hash: md5
+      md5: 2f6a9b59ae601c58a02afe4b69c6d3ab
+      size: 43368
+    - path: metrics/scores.json
+      hash: md5
+      md5: 6fde1014d0fb3219c61c363fd1781c22
+      size: 137
+    - path: models/har.ubj
+      hash: md5
+      md5: f17a58e04db522a147e64768e525ea53
+      size: 894565

@@ -1,0 +1,26 @@
+stages:
+  train:
+    cmd: python train.py
+    deps:
+      - train.py
+      - requirements.txt
+      - X_train.txt
+      - y_train.txt
+      - subject_train.txt
+    params:
+      - split
+      - model
+      - mlflow
+    outs:
+      - models/har.ubj
+    metrics:
+      - metrics/scores.json:
+          cache: false
+    plots:
+      - metrics/confusion_matrix.png:
+          cache: false
+      - metrics/predictions.csv:
+          cache: false
+          template: confusion
+          x: actual
+          y: predicted

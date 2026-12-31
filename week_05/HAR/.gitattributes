@@ -1,0 +1,3 @@
+train.py text eol=lf
+requirements.txt text eol=lf
+metrics/predictions.csv text eol=lf
